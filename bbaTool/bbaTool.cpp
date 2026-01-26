@@ -1,6 +1,5 @@
 // bbaTool.cpp : Defines the entry point for the console application.
 //
-#pragma pack(4)
 #include "stdafx.h"
 #include <stdio.h>
 #include <stdint.h>
